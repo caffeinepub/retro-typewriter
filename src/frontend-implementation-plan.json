@@ -1,0 +1,171 @@
+{
+  "kind": "implementation_plan",
+  "version": "1.0",
+  "title": "Add flashcard system with file input and educational study materials for students",
+  "requirements": [
+    {
+      "id": "REQ-13",
+      "summary": "Create a flashcard system where users can upload flashcard sets from files (JSON or CSV format) and view them in an interactive study interface",
+      "acceptanceCriteria": [
+        "Users can upload flashcard files in JSON or CSV format",
+        "Flashcard sets are stored in the backend with user association",
+        "Users can view and flip through their uploaded flashcards",
+        "Flashcards display question on front and answer on back with flip animation"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/pages/FlashcardsPage.tsx",
+          "operation": "create",
+          "description": "Create FlashcardsPage component displaying all user flashcard sets with upload functionality. Include file input accepting JSON/CSV formats, parse uploaded files to extract question/answer pairs, call backend uploadFlashcardSet method to persist data, and display list of uploaded sets with titles and card counts. Include error handling for invalid file formats."
+        },
+        {
+          "path": "frontend/src/components/FlashcardViewer.tsx",
+          "operation": "create",
+          "description": "Create FlashcardViewer component for interactive flashcard study interface. Display selected flashcard set with flip animation toggling between question (front) and answer (back). Include navigation controls for sequential review (previous/next buttons), progress indicator showing current card position, and session tracking. Apply terminal-themed styling consistent with existing pages."
+        },
+        {
+          "path": "frontend/src/hooks/useFlashcards.ts",
+          "operation": "create",
+          "description": "Create custom hook useFlashcards wrapping React Query hooks for flashcard operations. Include useQuery for getUserFlashcardSets and getFlashcardSet, useMutation for uploadFlashcardSet and deleteFlashcardSet with appropriate cache invalidation. Handle loading states, errors, and optimistic updates."
+        },
+        {
+          "path": "frontend/src/utils/flashcardParser.ts",
+          "operation": "create",
+          "description": "Create utility functions for parsing flashcard files. Implement parseFlashcardFile accepting File object and returning array of Flashcard objects. Support JSON format (array of objects with question/answer fields) and CSV format (two columns: question, answer). Include validation for required fields and proper error messages for malformed files."
+        }
+      ]
+    },
+    {
+      "id": "REQ-14",
+      "summary": "Create a StudyMaterialsPage where users can upload, organize, and access various study materials including notes, PDFs, and other educational resources targeted toward college students",
+      "acceptanceCriteria": [
+        "New StudyMaterialsPage accessible from main navigation",
+        "Users can upload multiple types of study materials (PDFs, text files, images)",
+        "Study materials are categorized and organized by subject or topic",
+        "Users can retrieve and download their uploaded study materials",
+        "Interface shows file names, upload dates, and file types"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/pages/StudyMaterialsPage.tsx",
+          "operation": "create",
+          "description": "Create StudyMaterialsPage component for uploading and managing study materials. Use the blob-storage component to handle file uploads with ExternalBlob.fromBytes for file content and withUploadProgress to track upload percentage. Verify the component's usage instructions before implementing. Include file input accepting multiple file types (PDFs, text files, images), call backend addStudyMaterial with title and content URL, display uploaded materials in organized grid/list with file metadata (name, type, upload date), implement download functionality using ExternalBlob.getDirectURL for streaming, and add category/subject filtering. Apply terminal aesthetic styling."
+        },
+        {
+          "path": "frontend/src/hooks/useStudyMaterials.ts",
+          "operation": "create",
+          "description": "Create custom hook useStudyMaterials wrapping React Query hooks for study material operations. Include useQuery for getUserStudyMaterials and getStudyMaterial, useMutation for addStudyMaterial and deleteStudyMaterial with cache invalidation. Handle file upload progress state and error scenarios."
+        },
+        {
+          "path": "frontend/src/components/StudyMaterialCard.tsx",
+          "operation": "create",
+          "description": "Create StudyMaterialCard component displaying individual study material with metadata (title, file type icon, upload date). Include download button using ExternalBlob.getDirectURL, delete button with confirmation, and category badge. Apply terminal-themed card styling with hover effects."
+        }
+      ]
+    },
+    {
+      "id": "REQ-15",
+      "summary": "Add a FlashcardsPage with flashcard study modes including sequential review, random shuffle, and self-assessment marking",
+      "acceptanceCriteria": [
+        "FlashcardsPage displays all user flashcard sets",
+        "Users can select a flashcard set to begin studying",
+        "Study interface includes sequential and random review modes",
+        "Users can mark cards as 'known' or 'needs review' for focused practice",
+        "Progress tracking shows cards reviewed in current session"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/pages/FlashcardsPage.tsx",
+          "operation": "modify",
+          "description": "Enhance FlashcardsPage to include flashcard set selection interface. Display all user sets as clickable cards showing title and card count. When user selects a set, render FlashcardStudyInterface component with the selected set. Add mode selector toggle for sequential vs random review modes."
+        },
+        {
+          "path": "frontend/src/components/FlashcardStudyInterface.tsx",
+          "operation": "create",
+          "description": "Create FlashcardStudyInterface component managing study session state. Implement sequential and random review modes with card shuffling for random mode. Include self-assessment buttons ('Known', 'Needs Review') updating local session state. Track reviewed cards count and display progress bar. Filter to show only 'needs review' cards when focused practice is enabled. Integrate FlashcardViewer component for card display and flip animation."
+        },
+        {
+          "path": "frontend/src/hooks/useFlashcardSession.ts",
+          "operation": "create",
+          "description": "Create custom hook useFlashcardSession managing study session state. Track current card index, review mode (sequential/random), card mastery status (known/needs review), session progress metrics, and reviewed cards list. Provide functions for navigating cards, marking mastery status, toggling review mode, and resetting session."
+        }
+      ]
+    },
+    {
+      "id": "REQ-16",
+      "summary": "Integrate study tools into the existing paper writing workflow so students can access flashcards and study materials while writing papers on the platform",
+      "acceptanceCriteria": [
+        "Study materials are accessible from the HomePage writing interface",
+        "Users can open a side panel or modal to view flashcards while writing",
+        "Quick reference to study materials is available without leaving the writing page",
+        "Integration maintains the existing retro terminal aesthetic"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/pages/HomePage.tsx",
+          "operation": "modify",
+          "description": "Enhance HomePage writing interface with study tools integration. Add floating action button or toolbar button to open study tools panel. Include state management for panel visibility. Maintain existing writing functionality and token earning system. Apply terminal styling to new UI elements."
+        },
+        {
+          "path": "frontend/src/components/StudyToolsPanel.tsx",
+          "operation": "create",
+          "description": "Create StudyToolsPanel component as side panel or modal overlay for quick access to flashcards and study materials during writing. Include tabs for switching between flashcards and study materials views. For flashcards, display mini FlashcardViewer with simplified controls. For study materials, show searchable list with quick preview/download. Add close button and maintain terminal aesthetic with semi-transparent backdrop and green-bordered panel."
+        }
+      ]
+    },
+    {
+      "id": "REQ-17",
+      "summary": "Add navigation menu items for Flashcards and Study Materials pages in the Header component",
+      "acceptanceCriteria": [
+        "Header navigation includes 'Flashcards' menu item",
+        "Header navigation includes 'Study Materials' menu item",
+        "New menu items follow existing terminal-themed styling",
+        "Navigation links route to appropriate pages"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/Header.tsx",
+          "operation": "modify",
+          "description": "Add 'Flashcards' and 'Study Materials' navigation menu items to the Header component. Insert new Link components in the navigation menu following existing pattern and terminal styling. Route to /flashcards and /study-materials paths respectively. Maintain consistent spacing and hover effects with existing menu items."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Register routes for FlashcardsPage and StudyMaterialsPage in the TanStack Router configuration. Add route definitions for /flashcards and /study-materials paths with lazy-loaded page components. Ensure routes are protected by authentication and profile setup guards following existing pattern."
+        }
+      ]
+    },
+    {
+      "id": "REQ-18",
+      "summary": "Fix page stability issues when switching between navigation tabs to ensure smooth transitions without crashes or layout breaks",
+      "acceptanceCriteria": [
+        "All navigation tabs load without errors",
+        "Page transitions are smooth and stable",
+        "No layout breaks or crashes occur when switching between tabs",
+        "Component state is properly managed during navigation"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Review and stabilize route configuration to prevent crashes during navigation. Ensure proper error boundaries are in place, add Suspense fallbacks for lazy-loaded routes, verify router configuration follows TanStack Router best practices, and test all navigation transitions. Add key props to route components if needed to force remounting on navigation."
+        },
+        {
+          "path": "frontend/src/pages/FlashcardsPage.tsx",
+          "operation": "modify",
+          "description": "Ensure FlashcardsPage properly manages component lifecycle and cleans up state on unmount. Add useEffect cleanup functions for event listeners or timers, verify query dependencies in hooks, and handle loading/error states gracefully to prevent layout breaks."
+        },
+        {
+          "path": "frontend/src/pages/StudyMaterialsPage.tsx",
+          "operation": "modify",
+          "description": "Ensure StudyMaterialsPage properly manages component lifecycle and cleans up state on unmount. Add useEffect cleanup for file upload operations, verify blob-storage component usage follows best practices, and handle async operations cancellation on navigation away."
+        },
+        {
+          "path": "frontend/src/components/Header.tsx",
+          "operation": "modify",
+          "description": "Review Header component for any state management issues causing instability during navigation. Ensure navigation links properly use TanStack Router Link components, verify active route detection doesn't cause unnecessary re-renders, and confirm menu state resets appropriately on route changes."
+        }
+      ]
+    }
+  ]
+}

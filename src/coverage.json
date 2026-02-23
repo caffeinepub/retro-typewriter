@@ -1,0 +1,132 @@
+{
+  "kind": "coverage_report",
+  "version": "1.0",
+  "generatedAt": "2026-02-23T20:59:34.204Z",
+  "sources": {
+    "buildRequest": true,
+    "implementationPlan": true
+  },
+  "requirements": {
+    "total": 6,
+    "implemented": 6,
+    "items": [
+      {
+        "id": "REQ-13",
+        "summary": "Create a flashcard system where users can upload flashcard sets from files (JSON or CSV format) and view them in an interactive study interface",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/pages/FlashcardsPage.tsx",
+          "frontend/src/components/FlashcardViewer.tsx",
+          "frontend/src/hooks/useFlashcards.ts",
+          "frontend/src/utils/flashcardParser.ts"
+        ],
+        "matchedFiles": [
+          "frontend/src/pages/FlashcardsPage.tsx",
+          "frontend/src/components/FlashcardViewer.tsx",
+          "frontend/src/utils/flashcardParser.ts"
+        ]
+      },
+      {
+        "id": "REQ-14",
+        "summary": "Create a StudyMaterialsPage where users can upload, organize, and access various study materials including notes, PDFs, and other educational resources targeted toward college students",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/pages/StudyMaterialsPage.tsx",
+          "frontend/src/hooks/useStudyMaterials.ts",
+          "frontend/src/components/StudyMaterialCard.tsx"
+        ],
+        "matchedFiles": [
+          "frontend/src/pages/StudyMaterialsPage.tsx",
+          "frontend/src/components/StudyMaterialCard.tsx"
+        ]
+      },
+      {
+        "id": "REQ-15",
+        "summary": "Add a FlashcardsPage with flashcard study modes including sequential review, random shuffle, and self-assessment marking",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/pages/FlashcardsPage.tsx",
+          "frontend/src/components/FlashcardStudyInterface.tsx",
+          "frontend/src/hooks/useFlashcardSession.ts"
+        ],
+        "matchedFiles": [
+          "frontend/src/pages/FlashcardsPage.tsx",
+          "frontend/src/components/FlashcardStudyInterface.tsx",
+          "frontend/src/hooks/useFlashcardSession.ts"
+        ]
+      },
+      {
+        "id": "REQ-16",
+        "summary": "Integrate study tools into the existing paper writing workflow so students can access flashcards and study materials while writing papers on the platform",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/pages/HomePage.tsx",
+          "frontend/src/components/StudyToolsPanel.tsx"
+        ],
+        "matchedFiles": [
+          "frontend/src/pages/HomePage.tsx",
+          "frontend/src/components/StudyToolsPanel.tsx"
+        ]
+      },
+      {
+        "id": "REQ-17",
+        "summary": "Add navigation menu items for Flashcards and Study Materials pages in the Header component",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/components/Header.tsx",
+          "frontend/src/App.tsx"
+        ],
+        "matchedFiles": [
+          "frontend/src/components/Header.tsx",
+          "frontend/src/App.tsx"
+        ]
+      },
+      {
+        "id": "REQ-18",
+        "summary": "Fix page stability issues when switching between navigation tabs to ensure smooth transitions without crashes or layout breaks",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/App.tsx",
+          "frontend/src/pages/FlashcardsPage.tsx",
+          "frontend/src/pages/StudyMaterialsPage.tsx",
+          "frontend/src/components/Header.tsx"
+        ],
+        "matchedFiles": [
+          "frontend/src/App.tsx",
+          "frontend/src/pages/FlashcardsPage.tsx",
+          "frontend/src/pages/StudyMaterialsPage.tsx",
+          "frontend/src/components/Header.tsx"
+        ]
+      }
+    ]
+  },
+  "changedFiles": [
+    "backend/main.mo",
+    "backend/migration.mo",
+    "build-request.json",
+    "feature_evidence.json",
+    "frontend-file-summaries.txt",
+    "frontend-implementation-plan.json",
+    "frontend/src/App.tsx",
+    "frontend/src/backend.d.ts",
+    "frontend/src/backend.ts",
+    "frontend/src/components/FlashcardStudyInterface.tsx",
+    "frontend/src/components/FlashcardViewer.tsx",
+    "frontend/src/components/Header.tsx",
+    "frontend/src/components/StudyMaterialCard.tsx",
+    "frontend/src/components/StudyToolsPanel.tsx",
+    "frontend/src/declarations/backend.did.d.ts",
+    "frontend/src/declarations/backend.did.js",
+    "frontend/src/hooks/useFlashcardSession.ts",
+    "frontend/src/hooks/useQueries.ts",
+    "frontend/src/index.css",
+    "frontend/src/pages/FlashcardsPage.tsx",
+    "frontend/src/pages/HomePage.tsx",
+    "frontend/src/pages/StudyMaterialsPage.tsx",
+    "frontend/src/utils/flashcardParser.ts",
+    "project_state.json",
+    "scratch/component-selection.json",
+    "spec.md",
+    "spec_vs_diff_report.json"
+  ]
+}

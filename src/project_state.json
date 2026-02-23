@@ -1,0 +1,239 @@
+{
+  "schemaVersion": "1.0.0",
+  "projectStateVersion": 7,
+  "summary": "Retro typing interface evolving into an experimental online country platform with encrypted messaging, document storage, AI-evaluated quality-based currency system, business templates, government formation (at 10 users), virtual land/website claiming, press system, dictator-to-democracy governance transition, and educational study tools including flashcards and study materials for high school and college students",
+  "architectural_notes": [
+    "Single-page web application with minimal UI",
+    "Retro/monospace font for authentic old computer aesthetic",
+    "Real-time word counting functionality",
+    "Platform evolving into experimental online country with governance systems",
+    "AI evaluation engine for sentence quality assessment",
+    "Peer-to-peer encrypted messaging infrastructure",
+    "User role hierarchy: Dictator → elected government officials → citizens",
+    "Business and news outlet approval workflows",
+    "Virtual economy with token-based currency system",
+    "Educational focus: integrate study tools for high school and college students"
+  ],
+  "known_issues": [
+    "Page stability issues when switching between tabs"
+  ],
+  "isFixRequest": true,
+  "existing_features": [
+    {
+      "id": "feature-create-a-fullscreen-black-background-typing-interface-where-users-can-type-freely",
+      "title": "Create a fullscreen black background typing interface where users can type freely",
+      "reqIds": [
+        "REQ-1"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-display-typed-text-in-a-retro-monospace-computer-font-that-evokes-old-computer-terminals",
+      "title": "Display typed text in a retro monospace computer font that evokes old computer terminals",
+      "reqIds": [
+        "REQ-2"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-display-a-word-count-gauge-at-the-top-of-the-screen-that-updates-in-real-time-as-the-user-types",
+      "title": "Display a word count gauge at the top of the screen that updates in real-time as the user types",
+      "reqIds": [
+        "REQ-3"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-apply-a-distinctive-retro-terminal-visual-theme-with-cohesive-colors-typography-and-layout-that-evokes-classic-computer-terminals-from-the-1980s",
+      "title": "Apply a distinctive retro terminal visual theme with cohesive colors, typography, and layout that evokes classic computer terminals from the 1980s",
+      "reqIds": [
+        "REQ-4"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-implement-encrypted-in-app-peer-to-peer-messaging-system-where-users-can-send-messages-to-friends-using-shared-links-keeping-all-communication-within-the-application",
+      "title": "Implement encrypted in-app peer-to-peer messaging system where users can send messages to friends using shared links, keeping all communication within the application",
+      "reqIds": [
+        "REQ-5"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-document-storage-system-with-secure-upload-and-retrieval-capabilities-for-users-to-store-and-access-their-documents",
+      "title": "Create document storage system with secure upload and retrieval capabilities for users to store and access their documents",
+      "reqIds": [
+        "REQ-6"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-implement-ai-evaluated-quality-based-currency-system-that-analyzes-sentence-quality-and-awards-variable-token-rewards-based-on-writing-quality-metrics",
+      "title": "Implement AI-evaluated quality-based currency system that analyzes sentence quality and awards variable token rewards based on writing quality metrics",
+      "reqIds": [
+        "REQ-7"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-business-template-system-with-ai-approval-workflow-where-users-can-apply-to-create-businesses-using-templates-that-must-be-approved-before-activation",
+      "title": "Create business template system with AI-approval workflow where users can apply to create businesses using templates that must be approved before activation",
+      "reqIds": [
+        "REQ-8"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-implement-government-formation-system-that-automatically-triggers-when-10-users-join-the-platform-establishing-initial-dictator-governance-with-planned-transition-to-democratic-elections",
+      "title": "Implement government formation system that automatically triggers when 10 users join the platform, establishing initial dictator governance with planned transition to democratic elections",
+      "reqIds": [
+        "REQ-9"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-build-virtual-land-and-web-space-tracking-system-where-users-can-claim-different-websites-virtually-treating-online-space-as-digital-territory-with-data-tracking",
+      "title": "Build virtual land and web space tracking system where users can claim different websites virtually, treating online space as digital territory with data tracking",
+      "reqIds": [
+        "REQ-10"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-free-press-system-with-ai-and-admin-approved-news-outlet-applications-where-news-organizations-must-apply-and-be-approved-before-publishing",
+      "title": "Create free press system with AI and admin-approved news outlet applications, where news organizations must apply and be approved before publishing",
+      "reqIds": [
+        "REQ-11"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-maintain-the-existing-retro-terminal-aesthetic-with-green-border-and-green-text-throughout-all-new-features-and-interfaces",
+      "title": "Maintain the existing retro terminal aesthetic with green border and green text throughout all new features and interfaces",
+      "reqIds": [
+        "REQ-12"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-a-flashcard-system-where-users-can-upload-flashcard-sets-from-files-json-or-csv-format-and-view-them-in-an-interactive-study-interface",
+      "title": "Create a flashcard system where users can upload flashcard sets from files (JSON or CSV format) and view them in an interactive study interface",
+      "reqIds": [
+        "REQ-13"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-a-studymaterialspage-where-users-can-upload-organize-and-access-various-study-materials-including-notes-pdfs-and-other-educational-resources-targeted-toward-college-students",
+      "title": "Create a StudyMaterialsPage where users can upload, organize, and access various study materials including notes, PDFs, and other educational resources targeted toward college students",
+      "reqIds": [
+        "REQ-14"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-a-flashcardspage-with-flashcard-study-modes-including-sequential-review-random-shuffle-and-self-assessment-marking",
+      "title": "Add a FlashcardsPage with flashcard study modes including sequential review, random shuffle, and self-assessment marking",
+      "reqIds": [
+        "REQ-15"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-integrate-study-tools-into-the-existing-paper-writing-workflow-so-students-can-access-flashcards-and-study-materials-while-writing-papers-on-the-platform",
+      "title": "Integrate study tools into the existing paper writing workflow so students can access flashcards and study materials while writing papers on the platform",
+      "reqIds": [
+        "REQ-16"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-navigation-menu-items-for-flashcards-and-study-materials-pages-in-the-header-component",
+      "title": "Add navigation menu items for Flashcards and Study Materials pages in the Header component",
+      "reqIds": [
+        "REQ-17"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-fix-page-stability-issues-when-switching-between-navigation-tabs-to-ensure-smooth-transitions-without-crashes-or-layout-breaks",
+      "title": "Fix page stability issues when switching between navigation tabs to ensure smooth transitions without crashes or layout breaks",
+      "reqIds": [
+        "REQ-18"
+      ],
+      "version": 1
+    }
+  ],
+  "new_feature_requests": [
+    {
+      "id": "AR-1",
+      "summary": "Black screen typing interface with retro computer font",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-2",
+      "summary": "Word count gauge display at top of screen",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-3",
+      "summary": "Encrypted peer-to-peer messaging system with shared links for private friend communications",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-4",
+      "summary": "Document storage system with secure upload and retrieval",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-5",
+      "summary": "AI-evaluated quality-based currency system that rewards sentence quality with variable tokens",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-6",
+      "summary": "Business template system with AI-approval workflow for company creation",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-7",
+      "summary": "Government formation system that triggers when 10 users join, with dictator-to-democracy election transition",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-8",
+      "summary": "Virtual land/web space tracking and website claiming system",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-9",
+      "summary": "Free press system with AI/admin-approved news outlet applications",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-10",
+      "summary": "Flashcard system with file input support for study materials",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-11",
+      "summary": "Educational study materials and tools for high school and college students",
+      "reqIds": [],
+      "status": "pending"
+    }
+  ],
+  "gameProjectType": "none",
+  "projectName": "Retro Typewriter",
+  "clarification_mode": "instant",
+  "clarification_rounds": 0
+}

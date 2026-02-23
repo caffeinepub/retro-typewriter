@@ -1,0 +1,138 @@
+{
+  "kind": "build_request",
+  "title": "Add flashcard system with file input and educational study materials for students",
+  "projectName": "Nation Terminal",
+  "priority": "normal",
+  "requirements": [
+    {
+      "id": "REQ-13",
+      "text": "Create a flashcard system where users can upload flashcard sets from files (JSON or CSV format) and view them in an interactive study interface",
+      "target": "both",
+      "source": {
+        "messageIds": [
+          "msg-6"
+        ],
+        "quotes": [
+          "add flash cards that can be input as files"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Users can upload flashcard files in JSON or CSV format",
+        "Flashcard sets are stored in the backend with user association",
+        "Users can view and flip through their uploaded flashcards",
+        "Flashcards display question on front and answer on back with flip animation"
+      ]
+    },
+    {
+      "id": "REQ-14",
+      "text": "Create a StudyMaterialsPage where users can upload, organize, and access various study materials including notes, PDFs, and other educational resources targeted toward college students",
+      "target": "both",
+      "source": {
+        "messageIds": [
+          "msg-6"
+        ],
+        "quotes": [
+          "any other study material that could help high school and more directed toward college students"
+        ]
+      },
+      "acceptanceCriteria": [
+        "New StudyMaterialsPage accessible from main navigation",
+        "Users can upload multiple types of study materials (PDFs, text files, images)",
+        "Study materials are categorized and organized by subject or topic",
+        "Users can retrieve and download their uploaded study materials",
+        "Interface shows file names, upload dates, and file types"
+      ]
+    },
+    {
+      "id": "REQ-15",
+      "text": "Add a FlashcardsPage with flashcard study modes including sequential review, random shuffle, and self-assessment marking",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-6"
+        ],
+        "quotes": [
+          "flash cards that can be input as files and any other study material that could help high school and more directed toward college students"
+        ]
+      },
+      "acceptanceCriteria": [
+        "FlashcardsPage displays all user flashcard sets",
+        "Users can select a flashcard set to begin studying",
+        "Study interface includes sequential and random review modes",
+        "Users can mark cards as 'known' or 'needs review' for focused practice",
+        "Progress tracking shows cards reviewed in current session"
+      ]
+    },
+    {
+      "id": "REQ-16",
+      "text": "Integrate study tools into the existing paper writing workflow so students can access flashcards and study materials while writing papers on the platform",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-6"
+        ],
+        "quotes": [
+          "so it can be used to write papers and help students study while also having fun building a country"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Study materials are accessible from the HomePage writing interface",
+        "Users can open a side panel or modal to view flashcards while writing",
+        "Quick reference to study materials is available without leaving the writing page",
+        "Integration maintains the existing retro terminal aesthetic"
+      ]
+    },
+    {
+      "id": "REQ-17",
+      "text": "Add navigation menu items for Flashcards and Study Materials pages in the Header component",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-6"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Header navigation includes 'Flashcards' menu item",
+        "Header navigation includes 'Study Materials' menu item",
+        "New menu items follow existing terminal-themed styling",
+        "Navigation links route to appropriate pages"
+      ]
+    },
+    {
+      "id": "REQ-18",
+      "text": "Fix page stability issues when switching between navigation tabs to ensure smooth transitions without crashes or layout breaks",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-5"
+        ],
+        "quotes": [
+          "the nation seems to be a little rough has trouble holding the page up when clicking on different tabs"
+        ]
+      },
+      "acceptanceCriteria": [
+        "All navigation tabs load without errors",
+        "Page transitions are smooth and stable",
+        "No layout breaks or crashes occur when switching between tabs",
+        "Component state is properly managed during navigation"
+      ]
+    }
+  ],
+  "constraints": [
+    "Maintain the existing retro terminal aesthetic with green border and green text throughout all new features",
+    "Do not modify read-only files in frontend/src/hooks/useInternetIdentity.ts, frontend/src/hooks/useActor.ts, frontend/src/main.tsx, or frontend/src/components/ui",
+    "Keep all backend logic in the single main actor file (backend/main.mo)",
+    "Use the existing blob storage system for file uploads"
+  ],
+  "nonGoals": [
+    "Building a full learning management system (LMS)",
+    "Adding grading or teacher assignment features",
+    "Integrating with external educational platforms or APIs",
+    "Creating collaborative study group features",
+    "Adding real-time synchronization of study sessions"
+  ],
+  "imageRequirements": {
+    "required": [],
+    "edits": []
+  }
+}

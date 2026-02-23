@@ -1,0 +1,135 @@
+{
+  "kind": "feature_evidence_report",
+  "features": [
+    {
+      "featureId": "feature-create-a-flashcard-system-where-users-can-upload-flashcard-sets-from-files-json-or-csv-format-and-view-them-in-an-interactive-study-interface",
+      "featureTitle": "Create a flashcard system where users can upload flashcard sets from files (JSON or CSV format) and view them in an interactive study interface",
+      "files": [
+        "frontend/src/components/FlashcardViewer.tsx",
+        "frontend/src/pages/FlashcardsPage.tsx",
+        "frontend/src/utils/flashcardParser.ts"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0",
+        "authorization@4.0.0",
+        "blob-storage@4.0.0"
+      ],
+      "testIds": [
+        "REQ-13"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-create-a-studymaterialspage-where-users-can-upload-organize-and-access-various-study-materials-including-notes-pdfs-and-other-educational-resources-targeted-toward-college-students",
+      "featureTitle": "Create a StudyMaterialsPage where users can upload, organize, and access various study materials including notes, PDFs, and other educational resources targeted toward college students",
+      "files": [
+        "frontend/src/components/StudyMaterialCard.tsx",
+        "frontend/src/pages/StudyMaterialsPage.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0",
+        "authorization@4.0.0",
+        "blob-storage@4.0.0"
+      ],
+      "testIds": [
+        "REQ-14"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-add-a-flashcardspage-with-flashcard-study-modes-including-sequential-review-random-shuffle-and-self-assessment-marking",
+      "featureTitle": "Add a FlashcardsPage with flashcard study modes including sequential review, random shuffle, and self-assessment marking",
+      "files": [
+        "frontend/src/components/FlashcardStudyInterface.tsx",
+        "frontend/src/hooks/useFlashcardSession.ts",
+        "frontend/src/pages/FlashcardsPage.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0",
+        "authorization@4.0.0",
+        "blob-storage@4.0.0"
+      ],
+      "testIds": [
+        "REQ-15"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-integrate-study-tools-into-the-existing-paper-writing-workflow-so-students-can-access-flashcards-and-study-materials-while-writing-papers-on-the-platform",
+      "featureTitle": "Integrate study tools into the existing paper writing workflow so students can access flashcards and study materials while writing papers on the platform",
+      "files": [
+        "frontend/src/components/StudyToolsPanel.tsx",
+        "frontend/src/pages/HomePage.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0",
+        "authorization@4.0.0",
+        "blob-storage@4.0.0"
+      ],
+      "testIds": [
+        "REQ-16"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-add-navigation-menu-items-for-flashcards-and-study-materials-pages-in-the-header-component",
+      "featureTitle": "Add navigation menu items for Flashcards and Study Materials pages in the Header component",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/components/Header.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0",
+        "authorization@4.0.0",
+        "blob-storage@4.0.0"
+      ],
+      "testIds": [
+        "REQ-17"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-fix-page-stability-issues-when-switching-between-navigation-tabs-to-ensure-smooth-transitions-without-crashes-or-layout-breaks",
+      "featureTitle": "Fix page stability issues when switching between navigation tabs to ensure smooth transitions without crashes or layout breaks",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/components/Header.tsx",
+        "frontend/src/pages/FlashcardsPage.tsx",
+        "frontend/src/pages/StudyMaterialsPage.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0",
+        "authorization@4.0.0",
+        "blob-storage@4.0.0"
+      ],
+      "testIds": [
+        "REQ-18"
+      ],
+      "confidence": "high"
+    }
+  ]
+}
